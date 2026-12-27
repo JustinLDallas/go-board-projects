@@ -1,0 +1,5 @@
+# LED
+set_io o_LED_4 60
+
+# Switch
+set_io i_Switch_4 52
